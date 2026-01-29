@@ -1,0 +1,7 @@
+# Ignore generated media/transcripts
+/audio/*
+/transcripts/*
+
+# Keep empty dirs in repo
+!/audio/.gitkeep
+!/transcripts/.gitkeep
